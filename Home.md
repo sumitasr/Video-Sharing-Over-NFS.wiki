@@ -1,1 +1,1 @@
-Welcome to the Video-Sharing-Over-NFS wiki!
+Welcome to the Video Sharing Over NFS wiki!
